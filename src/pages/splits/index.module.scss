@@ -1,0 +1,97 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $spacing-lg $page-padding 120rpx;
+
+  .searchWrap {
+    margin-bottom: $spacing-md;
+  }
+
+  .filterTabs {
+    display: flex;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-lg;
+    overflow-x: auto;
+    padding-bottom: 8rpx;
+
+    .tabItem {
+      flex-shrink: 0;
+      padding: 12rpx 28rpx;
+      border-radius: $radius-button;
+      font-size: $font-size-sm;
+      color: $color-text-secondary;
+      background: $color-bg-card;
+      box-shadow: $shadow-card;
+      white-space: nowrap;
+      transition: all $transition-base;
+
+      &.active {
+        background: $color-primary;
+        color: $color-text-white;
+      }
+    }
+  }
+
+  .monthFilter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $spacing-md 0;
+    margin-bottom: $spacing-sm;
+
+    .label {
+      font-size: $font-size-md;
+      font-weight: $font-weight-semibold;
+      color: $color-text-primary;
+    }
+
+    .monthPicker {
+      display: flex;
+      align-items: center;
+      font-size: $font-size-md;
+      color: $color-primary;
+      font-weight: $font-weight-medium;
+
+      .arrow {
+        margin-left: 8rpx;
+        font-size: $font-size-sm;
+      }
+    }
+  }
+
+  .listHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-md;
+
+    .title {
+      font-size: $font-size-md;
+      font-weight: $font-weight-semibold;
+      color: $color-text-primary;
+    }
+
+    .stats {
+      font-size: $font-size-sm;
+      color: $color-text-tertiary;
+    }
+  }
+
+  .emptyState {
+    padding: $spacing-xl * 2 0;
+    text-align: center;
+
+    .emptyIcon {
+      font-size: 80rpx;
+      margin-bottom: $spacing-md;
+      opacity: 0.5;
+    }
+
+    .emptyText {
+      font-size: $font-size-md;
+      color: $color-text-tertiary;
+    }
+  }
+}

@@ -1,0 +1,47 @@
+@use '@/styles/variables.scss' as *;
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+
+  &.pending {
+    background: #FEF3C7;
+    color: #D97706;
+  }
+
+  &.confirmed {
+    background: #D1FAE5;
+    color: #059669;
+  }
+
+  &.appealing {
+    background: #DBEAFE;
+    color: #2563EB;
+  }
+
+  &.adjusted {
+    background: #EDE9FE;
+    color: #7C3AED;
+  }
+
+  &.processing {
+    background: #FEF3C7;
+    color: #D97706;
+  }
+
+  &.approved {
+    background: #D1FAE5;
+    color: #059669;
+  }
+
+  &.rejected {
+    background: #FEE2E2;
+    color: #DC2626;
+  }
+}

@@ -1,0 +1,181 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $spacing-lg $page-padding 160rpx;
+
+  .orderHeader {
+    background: $color-bg-card;
+    border-radius: $radius-lg;
+    padding: $spacing-lg;
+    margin-bottom: $spacing-md;
+    box-shadow: $shadow-card;
+
+    .headerTop {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: $spacing-lg;
+
+      .customerInfo {
+        .customerName {
+          font-size: $font-size-xl;
+          font-weight: $font-weight-bold;
+          color: $color-text-primary;
+          margin-bottom: 6rpx;
+        }
+
+        .customerPhone {
+          font-size: $font-size-sm;
+          color: $color-text-tertiary;
+        }
+      }
+    }
+
+    .projectInfo {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, rgba(139, 92, 246, 0.02) 100%);
+      border-radius: $radius-md;
+      padding: $spacing-lg;
+
+      .projectName {
+        font-size: $font-size-lg;
+        font-weight: $font-weight-semibold;
+        color: $color-text-primary;
+        margin-bottom: $spacing-md;
+      }
+
+      .amountRow {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+
+        .amount {
+          font-size: 52rpx;
+          font-weight: $font-weight-bold;
+          color: $color-amount;
+        }
+
+        .payDetails {
+          text-align: right;
+
+          .payTime {
+            font-size: $font-size-sm;
+            color: $color-text-secondary;
+            margin-bottom: 6rpx;
+          }
+
+          .payMethod {
+            font-size: $font-size-sm;
+            color: $color-text-tertiary;
+          }
+        }
+      }
+    }
+
+    .orderMeta {
+      margin-top: $spacing-md;
+      padding-top: $spacing-md;
+      border-top: 1rpx solid $color-divider;
+      display: flex;
+      justify-content: space-between;
+
+      .metaItem {
+        .label {
+          font-size: $font-size-sm;
+          color: $color-text-tertiary;
+          margin-bottom: 4rpx;
+        }
+
+        .value {
+          font-size: $font-size-sm;
+          color: $color-text-primary;
+        }
+      }
+    }
+  }
+
+  .sectionTitle {
+    font-size: $font-size-md;
+    font-weight: $font-weight-semibold;
+    color: $color-text-primary;
+    margin: $spacing-lg 0 $spacing-md;
+  }
+
+  .mySection {
+    background: linear-gradient(135deg, $color-primary 0%, $color-primary-dark 100%);
+    border-radius: $radius-lg;
+    padding: $spacing-lg;
+    margin-bottom: $spacing-md;
+    color: $color-text-white;
+    box-shadow: $shadow-card;
+
+    .label {
+      font-size: $font-size-sm;
+      opacity: 0.85;
+      margin-bottom: $spacing-xs;
+    }
+
+    .amount {
+      font-size: 52rpx;
+      font-weight: $font-weight-bold;
+      margin-bottom: $spacing-sm;
+    }
+
+    .roleTag {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 6rpx 20rpx;
+      border-radius: $radius-round;
+      font-size: $font-size-sm;
+      font-weight: $font-weight-medium;
+    }
+  }
+
+  .bottomBar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: $spacing-md $page-padding;
+    padding-bottom: calc(#{$spacing-md} + env(safe-area-inset-bottom));
+    background: $color-bg-card;
+    box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.08);
+    display: flex;
+    gap: $spacing-md;
+
+    .btn {
+      @include button-reset;
+      flex: 1;
+      height: $button-height-lg;
+      border-radius: $radius-button;
+      font-size: $font-size-md;
+      font-weight: $font-weight-semibold;
+      transition: all $transition-base;
+
+      &:active {
+        opacity: 0.9;
+        transform: scale(0.98);
+      }
+
+      &.confirmBtn {
+        background: $color-primary;
+        color: $color-text-white;
+      }
+
+      &.appealBtn {
+        background: #FEF2F2;
+        color: $color-error;
+      }
+    }
+
+    .disabledInfo {
+      flex: 1;
+      text-align: center;
+      line-height: $button-height-lg;
+      font-size: $font-size-md;
+      color: $color-text-tertiary;
+    }
+  }
+}

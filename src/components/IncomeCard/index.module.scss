@@ -1,0 +1,68 @@
+@use '@/styles/variables.scss' as *;
+
+.incomeCard {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-dark 100%);
+  border-radius: $radius-lg;
+  padding: $spacing-xl $spacing-lg;
+  color: $color-text-white;
+  margin-bottom: $spacing-md;
+
+  .cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-lg;
+
+    .monthLabel {
+      font-size: $font-size-md;
+      opacity: 0.9;
+    }
+
+    .orderCount {
+      font-size: $font-size-sm;
+      opacity: 0.8;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 6rpx 16rpx;
+      border-radius: $radius-round;
+    }
+  }
+
+  .totalSection {
+    margin-bottom: $spacing-xl;
+
+    .totalLabel {
+      font-size: $font-size-sm;
+      opacity: 0.85;
+      margin-bottom: $spacing-xs;
+    }
+
+    .totalAmount {
+      font-size: 64rpx;
+      font-weight: $font-weight-bold;
+      letter-spacing: 1rpx;
+    }
+  }
+
+  .splitRow {
+    display: flex;
+    gap: $spacing-md;
+
+    .splitCol {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: $radius-md;
+      padding: $spacing-md;
+
+      .label {
+        font-size: $font-size-sm;
+        opacity: 0.85;
+        margin-bottom: $spacing-xs;
+      }
+
+      .amount {
+        font-size: $font-size-lg;
+        font-weight: $font-weight-semibold;
+      }
+    }
+  }
+}

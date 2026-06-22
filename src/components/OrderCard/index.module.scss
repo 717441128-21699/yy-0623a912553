@@ -1,0 +1,92 @@
+@use '@/styles/variables.scss' as *;
+
+.orderCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+
+  .cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: $spacing-md;
+
+    .customerInfo {
+      flex: 1;
+      min-width: 0;
+
+      .customerName {
+        font-size: $font-size-lg;
+        font-weight: $font-weight-semibold;
+        color: $color-text-primary;
+        margin-bottom: 4rpx;
+      }
+
+      .customerPhone {
+        font-size: $font-size-sm;
+        color: $color-text-tertiary;
+      }
+    }
+  }
+
+  .projectInfo {
+    background: $color-bg-page;
+    border-radius: $radius-md;
+    padding: $spacing-md;
+    margin-bottom: $spacing-md;
+
+    .projectName {
+      font-size: $font-size-md;
+      font-weight: $font-weight-medium;
+      color: $color-text-primary;
+      margin-bottom: $spacing-sm;
+    }
+
+    .projectMeta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .amount {
+        font-size: $font-size-xl;
+        font-weight: $font-weight-bold;
+        color: $color-amount;
+      }
+
+      .payInfo {
+        text-align: right;
+        font-size: $font-size-sm;
+        color: $color-text-secondary;
+        line-height: 1.6;
+      }
+    }
+  }
+
+  .mySplit {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing-sm 0;
+    border-top: 1rpx solid $color-divider;
+
+    .label {
+      font-size: $font-size-sm;
+      color: $color-text-secondary;
+    }
+
+    .myAmount {
+      font-size: $font-size-lg;
+      font-weight: $font-weight-semibold;
+      color: $color-primary;
+
+      .role {
+        font-size: $font-size-xs;
+        color: $color-primary-light;
+        margin-left: $spacing-xs;
+        font-weight: $font-weight-normal;
+      }
+    }
+  }
+}

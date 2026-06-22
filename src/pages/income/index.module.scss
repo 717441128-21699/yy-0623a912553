@@ -1,0 +1,119 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: $spacing-lg $page-padding 120rpx;
+
+  .monthTabs {
+    display: flex;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-lg;
+    overflow-x: auto;
+    padding-bottom: 8rpx;
+
+    .tabItem {
+      flex-shrink: 0;
+      padding: 16rpx 32rpx;
+      border-radius: $radius-button;
+      font-size: $font-size-sm;
+      color: $color-text-secondary;
+      background: $color-bg-card;
+      box-shadow: $shadow-card;
+      white-space: nowrap;
+      transition: all $transition-base;
+
+      &.active {
+        background: $color-primary;
+        color: $color-text-white;
+      }
+    }
+  }
+
+  .adjustSection {
+    margin-top: $spacing-lg;
+
+    .sectionTitle {
+      font-size: $font-size-md;
+      font-weight: $font-weight-semibold;
+      color: $color-text-primary;
+      margin-bottom: $spacing-md;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .tip {
+        font-size: $font-size-sm;
+        font-weight: $font-weight-normal;
+        color: $color-text-tertiary;
+      }
+    }
+
+    .adjustList {
+      .adjustItem {
+        background: $color-bg-card;
+        border-radius: $radius-lg;
+        padding: $spacing-lg;
+        margin-bottom: $spacing-md;
+        box-shadow: $shadow-card;
+
+        .adjustHeader {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          margin-bottom: $spacing-sm;
+
+          .reason {
+            font-size: $font-size-md;
+            font-weight: $font-weight-medium;
+            color: $color-text-primary;
+          }
+
+          .delta {
+            font-size: $font-size-lg;
+            font-weight: $font-weight-semibold;
+
+            &.positive {
+              color: $color-success;
+            }
+
+            &.negative {
+              color: $color-error;
+            }
+          }
+        }
+
+        .note {
+          font-size: $font-size-sm;
+          color: $color-text-secondary;
+          line-height: 1.6;
+          margin-bottom: $spacing-sm;
+        }
+
+        .time {
+          font-size: $font-size-sm;
+          color: $color-text-tertiary;
+        }
+      }
+    }
+
+    .emptyAdjust {
+      background: $color-bg-card;
+      border-radius: $radius-lg;
+      padding: $spacing-xl * 1.5;
+      text-align: center;
+      box-shadow: $shadow-card;
+
+      .icon {
+        font-size: 56rpx;
+        margin-bottom: $spacing-sm;
+        opacity: 0.5;
+      }
+
+      .text {
+        font-size: $font-size-sm;
+        color: $color-text-tertiary;
+      }
+    }
+  }
+}
